@@ -10,17 +10,17 @@ import type { Locale, Localized } from "./config";
 
 const meta = {
   title: {
-    fr: "Amer AIT CHIKHOUNE · Développeur full-stack",
-    en: "Amer AIT CHIKHOUNE · Full-stack developer",
+    fr: "Amer AIT CHIKHOUNE · Software Developer",
+    en: "Amer AIT CHIKHOUNE · Software Developer",
   },
   description: {
-    fr: "Développeur full-stack, BUT Informatique à l'IUT de Metz. Applications web, mobile, automatisation et infrastructure.",
-    en: "Full-stack developer, BUT Informatique at IUT de Metz. Web apps, mobile, automation and infrastructure.",
+    fr: "Software Developer, BUT Informatique à l'IUT de Metz. Applications web, mobile, automatisation et infrastructure.",
+    en: "Software Developer, BUT Informatique at IUT de Metz. Web apps, mobile, automation and infrastructure.",
   },
   /** Repris tel quel dans le `jobTitle` des données structurées. */
   jobTitle: {
-    fr: "Développeur full-stack",
-    en: "Full-stack developer",
+    fr: "Software Developer",
+    en: "Software Developer",
   },
 } satisfies Record<string, Localized>;
 
@@ -36,8 +36,8 @@ const nav = {
 
 const overlay = {
   tagline: {
-    fr: "Développeur et futur pentester ?",
-    en: "Developer and future pentester?",
+    fr: "Software Developer",
+    en: "Software Developer",
   },
 } satisfies Record<string, Localized>;
 
@@ -47,8 +47,8 @@ const about = {
     en: "Amer AIT CHIKHOUNE, BUT Informatique student at IUT de Metz",
   },
   intro: {
-    fr: "Bonjour, je m'appelle AIT CHIKHOUNE Amer, j'étudie l'informatique en France et je suis actuellement ouvert à toute opportunité de stage ou d'alternance.",
-    en: "Hello everyone, my name is AIT CHIKHOUNE Amer, I study computer science in France, I'm currently open to any internship opportunities.",
+    fr: "Bonjour, je m'appelle AIT CHIKHOUNE Amer, j'étudie l'informatique en France et je suis actuellement en stage de développement IT/OT chez Rotarex.",
+    en: "Hello everyone, my name is AIT CHIKHOUNE Amer, I study computer science in France and I'm currently an IT/OT development intern at Rotarex.",
   },
   /** `{age}` est remplacé à l'exécution — l'âge est calculé, pas écrit en dur. */
   age: {

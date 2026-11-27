@@ -3,7 +3,7 @@ node_modules
 .git
 .claude
 npm-debug.log*
-.env*.local
+.env*
 README.md
 Dockerfile
 dockerfile

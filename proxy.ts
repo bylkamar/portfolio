@@ -30,6 +30,8 @@ export function proxy(request: NextRequest) {
   response.cookies.set(COOKIE_NAME, locale, {
     maxAge: COOKIE_MAX_AGE,
     path: "/",
+    sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
   });
   return response;
 }
